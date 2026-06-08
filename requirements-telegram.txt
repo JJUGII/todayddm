@@ -1,0 +1,4 @@
+# TodayDDM Telegram bot (todayddm_telegram_bot.py)
+python-telegram-bot[job-queue]>=21.0,<24
+python-dotenv>=1.0.0
+openai>=1.30.0

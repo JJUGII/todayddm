@@ -1,0 +1,6 @@
+# B-roll 수집(collect_broll) 최소 의존성 — TodayDDM venv311(또는 venv)에 추가 설치:
+#   pip install -r requirements-broll.txt
+# 후보 topic clustering 정확도 향상(선택): pip install rapidfuzz
+requests>=2.28.0
+python-dotenv>=1.0.0
+yt-dlp>=2024.12.0

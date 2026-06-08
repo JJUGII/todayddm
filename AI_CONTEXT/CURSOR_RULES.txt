@@ -1,0 +1,14 @@
+작업 시작 전 반드시 AI_CONTEXT 아래 파일을 읽고 현재 프로젝트 상태를 파악한다.
+
+특히 다음을 우선 컨텍스트로 사용한다:
+- AI_CONTEXT/PROJECT_CONTEXT.md
+- AI_CONTEXT/CURRENT_STATUS.md
+- AI_CONTEXT/TODO.md
+- AI_CONTEXT/KNOWN_ISSUES.md
+- AI_CONTEXT/RULES.md
+
+작업 완료 후 변경사항을 AI_CONTEXT/CURRENT_STATUS.md 및 AI_CONTEXT/TODO.md에 반영한다. 새로 확인된 결함·회귀는 AI_CONTEXT/KNOWN_ISSUES.md에 남긴다.
+
+긴 채팅 히스토리보다 위 문서를 우선 신뢰한다. 상세 흐름이 필요하면 AI_CONTEXT/SYSTEM_FLOW.md, 쇼츠 톤은 AI_CONTEXT/SHORTS_STYLE_GUIDE.md를 추가로 읽는다.
+
+코드 수정 시: 기존 CLI --mode와 환경 변수 이름을 깨뜨리지 않는다. todayddm_trend_factory.py는 전체 rewrite 금지, 작은 패치로 나눈다. API 키·토큰·개인 경로를 문서나 코드 주석에 넣지 않는다.

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  macOS 로그인 후 1회: 점검 + Telegram 봇 기동 + Telegram 알림
+
+  설치 (사용자가 직접 실행):
+    cp jobs/com.todayddm.post-reboot-recover.plist.example \
+       ~/Library/LaunchAgents/com.todayddm.post-reboot-recover.plist
+    # plist 안 TODAYDDM_DIR 경로를 실제 경로로 수정
+    launchctl load ~/Library/LaunchAgents/com.todayddm.post-reboot-recover.plist
+
+  제거:
+    launchctl unload ~/Library/LaunchAgents/com.todayddm.post-reboot-recover.plist
+
+  주의:
+  - 외장 디스크 /Volumes/JJU 가 로그인 시점에 안 붙어 있으면 FAIL 알림만 감
+  - StartInterval 로 5분 후 재시도 plist 를 추가하는 방법도 있음
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.todayddm.post-reboot-recover</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Volumes/JJU/#Project/Mac/todayddm/jobs/todayddm_post_reboot_recover.sh</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>TODAYDDM_DIR</key>
+    <string>/Volumes/JJU/#Project/Mac/todayddm</string>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardOutPath</key>
+  <string>/Volumes/JJU/#Project/Mac/todayddm/logs/post_reboot_recover.launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Volumes/JJU/#Project/Mac/todayddm/logs/post_reboot_recover.launchd.err.log</string>
+</dict>
+</plist>

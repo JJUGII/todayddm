@@ -1,0 +1,30 @@
+{
+  "mode": "per_line_audio_offsets",
+  "voice": "ko-KR-InJoonNeural",
+  "rate": "+18%",
+  "line_timings": [
+    {
+      "text": "왜 이렇게 난리일까요",
+      "start": 0.0,
+      "end": 2.54,
+      "pause_after_sec": 0.25,
+      "speech_duration": 2.54
+    },
+    {
+      "text": "근데 진짜 반전은",
+      "start": 2.79,
+      "end": 5.2,
+      "pause_after_sec": 0.45,
+      "speech_duration": 2.41
+    },
+    {
+      "text": "여러분 생각은 어떠신가요?",
+      "start": 5.65,
+      "end": 8.4,
+      "pause_after_sec": 0.2,
+      "speech_duration": 2.75
+    }
+  ],
+  "total_duration": 8.4,
+  "word_timestamps": []
+}

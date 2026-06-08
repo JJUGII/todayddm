@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m py_compile todayddm_trend_factory.py)",
+      "Bash(python3 -m py_compile todayddm_trend_factory.py todayddm_cli.py job_queue.py common.py)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -m py_compile todayddm_trend_factory.py todayddm_cli.py script_sentence_completion.py job_queue.py common.py)",
+      "Bash(grep -B2 -n \"reply_text\\\\|bot\\\\.send_message\" \"/Volumes/JJU/#Project/Mac/todayddm/todayddm_telegram_bot.py\" | grep -E \"^\\\\d+[-:]\" > /tmp/all_calls.txt && head -100 /tmp/all_calls.txt)",
+      "Bash(python3 /tmp/analyze_calls.py)",
+      "Bash(python3 -m py_compile todayddm_telegram_bot.py todayddm_trend_factory.py todayddm_cli.py)",
+      "Bash(python3 -m py_compile todayddm_trend_factory.py todayddm_telegram_bot.py todayddm_cli.py job_queue.py common.py)",
+      "Read(//opt/homebrew/Cellar/python@3.11/3.11.15_1/Frameworks/Python.framework/Versions/3.11/bin/**)",
+      "Bash(venv311/bin/python --version)",
+      "Bash(python3 -c \"import json; q=json.load\\(open\\('todayddm_resources/jobs/job_queue.json'\\)\\); jobs=q.get\\('jobs',[]\\); st={}; [st.update\\({j['status']: st.get\\(j['status'],0\\)+1}\\) for j in jobs]; print\\('queue:', st\\)\")",
+      "Bash(venv311/bin/python todayddm_cli.py --mode job-clear)"
+    ]
+  }
+}

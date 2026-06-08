@@ -1,0 +1,93 @@
+# ─── Secrets (절대 commit 금지) ────────────────────
+.env
+.env.*
+!.env.example
+credentials.json
+state/youtube_token.json
+*_token.json
+*_secret.json
+*.key
+*.pem
+client_secret*.json
+
+# ─── 런타임 자료 / 출력 (대용량) ───────────────────
+todayddm_output/
+todayddm_resources/
+logs/
+state/
+venv311/
+venv/
+.venv/
+broll_stock/
+local_stock/
+
+# ─── 큐 / job 상태 ─────────────────────────────────
+job_queue.json
+todayddm_candidates.json
+todayddm_last_result.json
+web_actions.json
+pipeline_stage.json
+latest_make_result.json
+
+# ─── 대용량 미디어 (저작권 문제) ───────────────────
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+
+# ─── 이미지 (선택적 — 작은 logo 등은 명시적 add) ──
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.svg
+!assets/logo*.png
+!docs/**/*.png
+
+# ─── Python ───────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# ─── 로그 / 임시 / 백업 ───────────────────────────
+*.log
+*.bak
+*.bak.*
+*.tmp
+*.swp
+tmp/
+.cache/
+
+# ─── macOS / IDE ──────────────────────────────────
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.iml
+
+# ─── 데이터 / DB ──────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.Identifier
+todayddm_export/
+tiktok_export*/
